@@ -1,0 +1,15 @@
+# Core API (Gemini-powered predictions + live environmental data)
+fastapi>=0.115.0,<0.120
+uvicorn[standard]>=0.30.6
+pydantic>=2.11.0
+email-validator>=2.2.0
+python-dotenv>=1.0.1
+httpx>=0.27.2
+bcrypt>=4.2.0
+PyJWT>=2.9.0
+joblib>=1.4.2
+scikit-learn>=1.5.2
+numpy>=2.0.0
+
+# Tests
+pytest>=8.3.3
